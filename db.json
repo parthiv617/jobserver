@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "id": "b13f",
+      "title": "parthiv",
+      "company": "apple",
+      "location": "calicut",
+      "description": "skilled electrician",
+      "phone": "345678955455"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "profile": {
+        "firstName": "John",
+        "lastName": "Doe"
+      }
+    }
+  ]
+}
